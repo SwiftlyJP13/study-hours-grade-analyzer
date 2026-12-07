@@ -1,0 +1,520 @@
+Chapman Chokes
+9
+135.0
+A
+Chris Cornell
+3
+18.0
+D
+Chris Cornell
+3
+18.0
+D
+Chris Cornell
+3
+18.0
+D
+Chris Cornell
+3
+18.0
+D
+Chris Cornell
+3
+18.0
+D
+Chris Cornell
+3
+18.0
+D
+Dominic Ward
+6
+15.0
+F
+Dominic Ward
+6
+15.0
+F
+Dominic Ward
+6
+15.0
+F
+Dominic Ward
+6
+15.0
+F
+Dominic Ward
+6
+15.0
+F
+Dominic Ward
+6
+15.0
+F
+Ella Thompson
+15
+225.0
+A
+Ella Thompson
+15
+225.0
+A
+Ella Thompson
+15
+225.0
+A
+Ella Thompson
+15
+225.0
+A
+Ella Thompson
+15
+225.0
+A
+Ella Thompson
+15
+225.0
+A
+Emy Martinez
+12
+144.0
+B
+Emy Martinez
+12
+144.0
+B
+Emy Martinez
+12
+144.0
+B
+Emy Martinez
+12
+144.0
+B
+Emy Martinez
+12
+144.0
+B
+Emy Martinez
+12
+144.0
+B
+Esteban Brooks
+11
+132.0
+B
+Esteban Brooks
+11
+132.0
+B
+Esteban Brooks
+11
+132.0
+B
+Esteban Brooks
+11
+132.0
+B
+Esteban Brooks
+11
+132.0
+B
+Esteban Brooks
+11
+132.0
+B
+Ethan Sanchez
+12
+132.0
+C
+Ethan Sanchez
+12
+132.0
+C
+Ethan Sanchez
+12
+132.0
+C
+Ethan Sanchez
+12
+132.0
+C
+Ethan Sanchez
+12
+132.0
+C
+Ethan Sanchez
+12
+132.0
+C
+Grace Hamilton
+3
+0.0
+F
+Grace Hamilton
+3
+0.0
+F
+Grace Hamilton
+3
+0.0
+F
+Grace Hamilton
+3
+0.0
+F
+Grace Hamilton
+3
+0.0
+F
+Grace Hamilton
+3
+0.0
+F
+Hannah Scott
+18
+216.0
+B
+Hannah Scott
+18
+216.0
+B
+Hannah Scott
+18
+216.0
+B
+Hannah Scott
+18
+216.0
+B
+Hannah Scott
+18
+216.0
+B
+Hannah Scott
+18
+216.0
+B
+Hugh Strokeman
+14
+168.0
+B
+Hugh Strokeman
+14
+168.0
+B
+Hugh Strokeman
+14
+168.0
+B
+Hugh Strokeman
+14
+168.0
+B
+Hugh Strokeman
+14
+168.0
+B
+Hugh Strokeman
+14
+168.0
+B
+Isabella Flores
+7
+0.0
+F
+Isabella Flores
+7
+0.0
+F
+Isabella Flores
+7
+0.0
+F
+Isabella Flores
+7
+0.0
+F
+Isabella Flores
+7
+0.0
+F
+Isabella Flores
+7
+0.0
+F
+Jared Mcain
+4
+59.0
+B
+Jefferey Lempstein
+7
+12.0
+F
+Jeremy Higgins
+7
+15.0
+F
+Joe Mama
+4
+20.0
+F
+Joe Mama
+4
+20.0
+F
+Joe Mama
+4
+20.0
+F
+Joe Mama
+4
+20.0
+F
+Joe Mama
+4
+20.0
+F
+Joe Mama
+4
+20.0
+F
+Jorge Tuerto
+17
+102.0
+D
+Jorge Luerto
+8
+150.0
+A
+Justin Timbs
+7
+28.0
+F
+Justin Timbs
+7
+28.0
+F
+Justin Timbs
+7
+28.0
+F
+Justin Timbs
+7
+28.0
+F
+Justin Timbs
+7
+28.0
+F
+Justin Timbs
+7
+28.0
+F
+Lola Rodman
+9
+135.0
+A
+Lucas Johnson
+5
+45.0
+C
+Lucas Johnson
+5
+45.0
+C
+Lucas Johnson
+5
+45.0
+C
+Lucas Johnson
+5
+45.0
+C
+Lucas Johnson
+5
+45.0
+C
+Lucas Johnson
+5
+45.0
+C
+Marcos Dembele
+7
+70000.0
+A
+Marcus Wright
+9
+81.0
+C
+Marcus Wright
+9
+81.0
+C
+Marcus Wright
+9
+81.0
+C
+Marcus Wright
+9
+81.0
+C
+Marcus Wright
+9
+81.0
+C
+Marcus Wright
+9
+81.0
+C
+Marshall Mathers
+10
+95.0
+C
+Marshall Mathers
+10
+95.0
+C
+Marshall Mathers
+10
+95.0
+C
+Marshall Mathers
+10
+95.0
+C
+Marshall Mathers
+10
+95.0
+C
+Marshall Mathers
+10
+95.0
+C
+Natalie Cruz
+9
+48.0
+F
+Natalie Cruz
+9
+48.0
+F
+Natalie Cruz
+9
+48.0
+F
+Natalie Cruz
+9
+48.0
+F
+Natalie Cruz
+9
+48.0
+F
+Natalie Cruz
+9
+48.0
+F
+Noah Ramirez
+10
+150.0
+A
+Noah Ramirez
+10
+150.0
+A
+Noah Ramirez
+10
+150.0
+A
+Noah Ramirez
+10
+150.0
+A
+Noah Ramirez
+10
+150.0
+A
+Noah Ramirez
+10
+150.0
+A
+Olivia Rodrystop
+5
+12.0
+F
+Olivia Rodrystop
+5
+12.0
+F
+Olivia Rodrystop
+5
+12.0
+F
+Olivia Rodrystop
+5
+12.0
+F
+Olivia Rodrystop
+5
+12.0
+F
+Olivia Rodrystop
+5
+12.0
+F
+Peyton Carter
+8
+66.0
+D
+Peyton Carter
+8
+66.0
+D
+Peyton Carter
+8
+66.0
+D
+Peyton Carter
+8
+66.0
+D
+Peyton Carter
+8
+66.0
+D
+Peyton Carter
+8
+66.0
+D
+Quinn Cook
+7
+105.0
+A
+Steph Curry
+6
+90.0
+A
+Steph Curry
+6
+90.0
+A
+Steph Curry
+6
+90.0
+A
+Steph Curry
+6
+90.0
+A
+Steph Curry
+6
+90.0
+A
+Steph Curry
+6
+90.0
+A
+Tip Top
+9
+135.0
+A
